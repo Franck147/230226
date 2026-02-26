@@ -90,12 +90,19 @@
         android:layout_height="wrap_content"
         />
 
+    <EditText
+        android:id="@+id/precioTotal"
+        android:hint="Precio Total"
+        android:enabled="false"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
 
 
     <Button
-        android:text="Calcular precio total"
+        android:id="@+id/calcular"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
+        android:text="Calcular precio total"
     />
 
 </LinearLayout>
